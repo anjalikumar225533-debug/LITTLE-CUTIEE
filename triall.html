@@ -1,0 +1,900 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Little Surprise For You My Dearest JAANU💗</title>
+
+
+<style>
+
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #ffd6e7,
+        #ffeef5,
+        #fdd1dc,
+        #fff5f8
+    );
+    color: #5c3748;
+    text-align: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.heart {
+    position: fixed;
+    bottom: -50px;
+    font-size: 25px;
+    animation: floatHeart 8s linear infinite;
+    opacity: 0.8;
+    z-index: 0;
+}
+
+@keyframes floatHeart {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================
+   SPARKLES
+========================= */
+
+.sparkle {
+    position: fixed;
+    font-size: 20px;
+    animation: sparkle 3s infinite;
+    z-index: 0;
+}
+
+@keyframes sparkle {
+
+    0%, 100% {
+        opacity: 0.2;
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+
+}
+
+
+/* =========================
+   PASSWORD LOGIN BOX
+========================= */
+
+#login {
+    position: relative;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.95);
+    width: 90%;
+    max-width: 500px;
+    margin: 80px auto;
+    padding: 45px 30px;
+    text-align: center;
+    border-radius: 35px;
+    border: 3px solid #ffd1e2;
+    box-shadow: 0 15px 40px rgba(190, 80, 120, 0.2);
+    animation: loginAppear 1s ease;
+}
+
+@keyframes loginAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+/* Lock Icon */
+
+.lock {
+    font-size: 70px;
+    margin-bottom: 15px;
+    animation: lockBounce 2s infinite;
+}
+
+@keyframes lockBounce {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+}
+
+
+/* Password Heading */
+
+#login h1 {
+    color: #d94f83;
+    margin: 15px 0;
+}
+
+
+/* Password Text */
+
+#login p {
+    color: #5c3748;
+    line-height: 1.6;
+}
+
+
+/* Password Input */
+
+#password {
+    width: 85%;
+    padding: 15px;
+    margin: 10px 0 15px;
+    border: 2px solid #f3a8c3;
+    border-radius: 30px;
+    background: #fff9fb;
+    text-align: center;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#password:focus {
+    border-color: #d94f83;
+
+    box-shadow:
+        0 0 12px
+        rgba(217, 79, 131, 0.25);
+}
+
+
+/* Unlock Button */
+
+#login button {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #d94f83,
+        #ef83a8
+    );
+
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#login button:hover {
+
+    transform: scale(1.05);
+
+    box-shadow:
+        0 8px 20px
+        rgba(217, 79, 131, 0.3);
+
+}
+
+
+/* Wrong Password Message */
+
+#error {
+    display: none;
+    color: #d9536f !important;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   SURPRISE PAGE
+========================= */
+
+#surprise {
+    display: none;
+    position: relative;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.96);
+    padding: 45px 30px;
+    width: 100%;
+    max-width: 850px;
+    margin: 40px auto;
+    border-radius: 35px;
+    border: 3px solid #ffd1e2;
+    box-shadow: 0 15px 50px rgba(190, 80, 120, 0.2);
+    animation: surpriseAppear 1.5s ease;
+}
+
+@keyframes surpriseAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================
+   BIG HEART
+========================= */
+
+.big-heart {
+    font-size: 80px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.message {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 25px auto;
+    max-width: 650px;
+}
+
+
+/* =========================
+   CUTE BOX
+========================= */
+
+.cute-box {
+    background: linear-gradient(
+        135deg,
+        #fff0f6,
+        #fff8fb
+    );
+
+    padding: 30px;
+    border-radius: 25px;
+    margin: 30px 0;
+    border: 2px dashed #efa4be;
+}
+
+
+/* =========================
+   PHOTO GALLERY
+========================= */
+
+.gallery-title {
+    color: #d94f83;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.photo-card {
+    background: white;
+    padding: 10px;
+    border-radius: 20px;
+
+    box-shadow:
+        0 5px 15px
+        rgba(190, 80, 120, 0.15);
+
+    transition: 0.3s;
+}
+
+.photo-card:hover {
+    transform: rotate(-2deg) scale(1.05);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.photo-card p {
+    margin-top: 10px;
+    color: #d94f83;
+    font-weight: bold;
+}
+
+
+/* =========================
+   REASONS SECTION
+========================= */
+
+.reasons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.reason {
+    background: #fff0f6;
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.reason:hover {
+    transform: translateY(-5px);
+}
+
+.reason span {
+    font-size: 35px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   HIDDEN MESSAGE
+========================= */
+
+#hiddenMessage {
+    display: none;
+    color: #d94f83;
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 30px;
+    padding: 25px;
+    background: #fff0f6;
+    border-radius: 25px;
+    animation: loginAppear 1s ease;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.signature {
+    margin-top: 35px;
+    font-size: 18px;
+    color: #d94f83;
+    font-style: italic;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:650px) {
+
+    #login {
+        margin: 50px auto;
+        padding: 35px 20px;
+    }
+
+    #surprise {
+        padding: 35px 20px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .reasons {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-card img {
+        height: 250px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .message {
+        font-size: 16px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     FLOATING HEARTS
+========================= -->
+
+<div class="heart" style="left:5%; animation-delay:0s;">💗</div>
+
+<div class="heart" style="left:15%; animation-delay:2s;">💕</div>
+
+<div class="heart" style="left:30%; animation-delay:4s;">💖</div>
+
+<div class="heart" style="left:50%; animation-delay:1s;">💓</div>
+
+<div class="heart" style="left:70%; animation-delay:3s;">💞</div>
+
+<div class="heart" style="left:85%; animation-delay:5s;">💗</div>
+
+<div class="heart" style="left:95%; animation-delay:6s;">💝</div>
+
+
+<!-- SPARKLES -->
+
+<div class="sparkle" style="top:10%; left:20%;">✨</div>
+
+<div class="sparkle" style="top:20%; left:80%;">⭐</div>
+
+<div class="sparkle" style="top:70%; left:10%;">✨</div>
+
+<div class="sparkle" style="top:80%; left:90%;">🌟</div>
+
+
+<!-- =========================
+     PASSWORD PAGE
+========================= -->
+
+<div id="login">
+
+    <div class="lock">
+        🔐
+    </div>
+
+    <h1>
+        A Little Surprise For You 💗
+    </h1>
+
+    <p>
+        There is something special waiting for you inside...
+        <br><br>
+        But first, enter the secret password 🤭💕
+    </p>
+
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Enter our special password 💌"
+    >
+
+
+    <br>
+
+
+    <button
+        type="button"
+        onclick="openSurprise()">
+
+        Unlock My Surprise 💕✨
+
+    </button>
+
+
+    <p id="error">
+
+        Hmm... that's not the password!
+        Try again
+        DONT YOU KNOW OUR ANNIVERSARY DATE🥺💗
+
+    </p>
+
+</div>
+
+
+
+<!-- =========================
+     SURPRISE PAGE
+========================= -->
+
+<div id="surprise">
+
+
+    <div class="big-heart">
+        💗
+    </div>
+
+
+    <h1>
+        YAYYYYY BABEY! You Found Your Surprise! 🥰
+    </h1>
+
+
+    <div class="message">
+
+        <p>
+            Heyyy babeyy! 💕
+        </p>
+
+
+        <p>
+            i dont know how but i managed to make this website for you somehow😭😭😭😭😭❤️
+        </p>
+
+
+        <p>
+            i know your veryyyyyyyyyy tired butttttt you are such a special person in my life,
+            and I hope this little surprise makes
+            you smile today😭😭💗
+        </p>
+
+
+        <p>
+            I MISSSSS YOUUUUUUUUUU SOOOOOOOOOOOOOO MUCHHHHHHHHHHH BABEYYYYY ....I WANNA HUGGG YOUUUUUU🥺❤️🥺❤️🥺
+        </p>
+
+    </div>
+
+
+
+    <!-- =========================
+         LOVE MESSAGE
+    ========================= -->
+
+    <div class="cute-box">
+
+        <h2>
+            💌 A Little Message For You
+        </h2>
+
+        <br>
+
+
+        <p>
+            If I could give you one thing in life,
+            I would give you the ability to see yourself
+            through my eyes.
+        </p>
+
+
+        <p>
+            Then you would know just how amazing
+            and special you truly are. 💕
+        </p>
+
+    </div>
+
+
+
+    <!-- =========================
+         PHOTO GALLERY
+    ========================= -->
+
+    <h2 class="gallery-title">
+        📸 Our Little Memories 💗
+    </h2>
+
+
+    <p>
+        Every picture holds a little memory
+        that makes me smile and makes me goo crazyyyy toooo😩😩😩😩😩🫦 🥰
+    </p>
+
+
+    <div class="gallery">
+
+
+        <div class="photo-card">
+
+            <img
+                src="PIC1.jpg"
+                alt="Our Memory 1"
+            >
+
+            <p>
+                Our special moment 💕
+            </p>
+
+        </div>
+
+
+
+        <div class="photo-card">
+
+            <img
+                src="PIC2.jpg"
+                alt="Our Memory 2"
+            >
+
+            <p>
+                A beautiful memory 🌸
+            </p>
+
+        </div>
+
+
+
+        <div class="photo-card">
+
+            <img
+                src="PIC3.jpg"
+                alt="Our Memory 3"
+            >
+
+            <p>
+                One of my favourites 💗
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =========================
+         REASONS
+    ========================= -->
+
+    <h2 class="gallery-title">
+        🌷 A Few Reasons You're Special 🌷
+    </h2>
+
+
+    <div class="reasons">
+
+
+        <div class="reason">
+
+            <span>😊</span>
+
+            You always know how
+            to make me smile.
+
+        </div>
+
+
+        <div class="reason">
+
+            <span>💗</span>
+
+            You make ordinary moments
+            feel special.
+
+        </div>
+
+
+        <div class="reason">
+
+            <span>🧸</span>
+
+            You are someone I can
+            always treasure.
+
+        </div>
+
+
+        <div class="reason">
+
+            <span>🌸</span>
+
+            You bring happiness
+            into my life.
+
+        </div>
+
+
+        <div class="reason">
+
+            <span>✨</span>
+
+            You are completely
+            one of a kind.
+
+        </div>
+
+
+        <div class="reason">
+
+            <span>💌</span>
+
+            You have a very special
+            place in my heart.
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =========================
+         FINAL SURPRISE
+    ========================= -->
+
+    <button
+        type="button"
+        onclick="showMessage()">
+
+        Click For One More Surprise 🎁💗
+
+    </button>
+
+
+    <div id="hiddenMessage">
+
+        🌸 You are my favourite notification. 🌸
+
+        <br><br>
+
+        💗 Keep smiling because your smile
+        makes everything a little brighter! 💗
+
+        <br><br>
+
+        🥰 And remember...
+
+        <br>
+
+        You are very, very special. 💕
+
+    </div>
+
+
+
+    <div class="signature">
+
+        Made especially for you
+        with lots of love 💕✨
+
+        <br><br>
+
+        🧸🌸💗🌷💌
+
+    </div>
+
+
+</div>
+
+
+
+<!-- =========================
+     PASSWORD JAVASCRIPT
+========================= -->
+
+<script>
+
+function openSurprise() {
+
+    // Get the password entered by the user
+    const enteredPassword = document
+        .getElementById("password")
+        .value
+        .trim();
+
+    // Correct password
+    const correctPassword = "06/11/23";
+
+    // Get login and surprise sections
+    const loginPage = document.getElementById("login");
+    const surprisePage = document.getElementById("surprise");
+    const errorMessage = document.getElementById("error");
+
+
+    // Check if password is correct
+    if (enteredPassword === correctPassword) {
+
+        // Hide password page
+        loginPage.style.display = "none";
+
+        // Show surprise page
+        surprisePage.style.display = "block";
+
+        // Hide error message
+        errorMessage.style.display = "none";
+
+        // Scroll to the top
+        window.scrollTo(0, 0);
+
+    } else {
+
+        // Show error message
+        errorMessage.style.display = "block";
+
+        // Clear password input
+        document.getElementById("password").value = "";
+
+        // Focus on password box
+        document.getElementById("password").focus();
+
+    }
+
+}
+
+
+function showMessage() {
+
+    // Show the final hidden message
+    document.getElementById("hiddenMessage").style.display = "block";
+
+}
+
+
+// Press Enter to unlock
+document.getElementById("password").addEventListener(
+    "keydown",
+    function(event) {
+
+        if (event.key === "Enter") {
+
+            openSurprise();
+
+        }
+
+    }
+);
+
+</script>
+
+
+</body>
+
+</html>
